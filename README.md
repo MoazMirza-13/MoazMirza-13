@@ -14,12 +14,12 @@ Focused on **JavaScript ecosystems**, modern frontend frameworks, and backend AP
 
 ## ⚙️ Tech Kit  
 
-| **Frontend**                  | **Backend**                | **Database**       | **Cloud & Deployment**            |
-|-------------------------------|----------------------------|--------------------|-----------------------------------|
-| JavaScript / TypeScript       | Node.js                    | PostgreSQL (SQL)   | AWS                               | 
-| React.js, Next.js             | Express.js, NestJS         | MongoDB (NoSQL)    | DigitalOcean                      | 
-| TailwindCSS, MUI, ShadCN      | Django                     |                    |                                   | 
-|                               | Supabase                   |                    |                                   |
+| **Frontend**                  | **Backend**                | **Database**       | **Cloud & Deployment**            | **Mobile**           |
+|-------------------------------|----------------------------|--------------------|-----------------------------------|----------------------|
+| JavaScript / TypeScript       | Node.js                    | PostgreSQL (SQL)   | Vercel                            | Dart                 |
+| React.js, Next.js             | Express.js, NestJS         | MongoDB (NoSQL)    | AWS                               | Flutter              |
+| TailwindCSS, MUI, ShadCN      | Django                     |                    | DigitalOcean                      | Google Play Console  |
+|                               | Supabase                   |                    |                                   | App Store Connect    |
 
 ---
 
