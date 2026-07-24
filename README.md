@@ -16,8 +16,8 @@ Focused on **JavaScript ecosystems**, modern frontend frameworks, and backend AP
 
 | **Frontend**                  | **Backend**                | **Database**       | **Cloud & Deployment**            | **Mobile**           |
 |-------------------------------|----------------------------|--------------------|-----------------------------------|----------------------|
-| JavaScript / TypeScript       | Node.js                    | PostgreSQL (SQL)   | Vercel                            | Dart                 |
-| React.js, Next.js             | Express.js, NestJS         | MongoDB (NoSQL)    | AWS                               | Flutter              |
+| JavaScript / TypeScript       | Node.js                    | PostgreSQL (SQL)   | Vercel                            | Flutter (Dart)       |
+| React.js, Next.js             | Express.js, NestJS         | MongoDB (NoSQL)    | AWS                               | React Native (JS/TS) |
 | TailwindCSS, MUI, ShadCN      | Django                     |                    | DigitalOcean                      | Google Play Console  |
 |                               | Supabase                   |                    |                                   | App Store Connect    |
 
