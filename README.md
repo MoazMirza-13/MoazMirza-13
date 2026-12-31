@@ -1,14 +1,18 @@
 # 👨‍💻 Moaz
 
-A **Full-Stack Developer** (frontend-focused) who enjoys building clean, scalable applications.  
-Focused on **JavaScript ecosystems**, modern frontend frameworks, and backend APIs — with a focus on delivering end-to-end solutions.  
+A **Full-Stack Engineer** from Pakistan 🇵🇰 who builds and ships complete products: **web apps, mobile apps, and AI-powered tools**.  
+I started in frontend. Now I work across the whole stack, from UI and APIs to databases, deployment, and app store releases.  
+
+**Latest:** [Quran Bot](https://quran-bot-web.vercel.app/), a free AI-powered Islamic app, live on the [App Store](https://apps.apple.com/app/id6820219255) and [Google Play](https://play.google.com/store/apps/details?id=com.moazmirza.quranbot).
 
 ---
 
 ## ⚡ Core Strengths
-- Frontend expertise with backend experiences
-- Hands-on with cloud setups and deployments
-- Curious and open to new tools and workflows
+- **Full-stack products:** multi-vendor stores, real-time ledgers, and invoicing that updates stock automatically, built with Next.js and Supabase
+- **Mobile apps:** built with React Native and Flutter, published on the App Store and Google Play
+- **AI products:** I build AI into real apps, with answers people can check
+- **Open source:** creator of [dev-portfolio-chatbot](https://www.npmjs.com/package/dev-portfolio-chatbot), an npm package for developer portfolios
+- **End-to-end ownership:** client projects from architecture to deployment on AWS, DigitalOcean, and Vercel
 
 ---
 
